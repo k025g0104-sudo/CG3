@@ -1,9 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <Filter Include="Debug">
-      <UniqueIdentifier>{65a74de9-1797-40dc-a7ae-edd588df6ebb}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Input">
       <UniqueIdentifier>{37d8bcf7-9a3a-438d-9aa8-37454b07fba8}</UniqueIdentifier>
     </Filter>
@@ -29,6 +26,9 @@
     <Filter Include="Utlity">
       <UniqueIdentifier>{b804ed9b-d814-4f6e-b635-fe7c854a6f95}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Debug">
+      <UniqueIdentifier>{9463abc7-a7dc-42dd-86c0-2eac7f7a972a}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="externals\imgui\imgui.cpp">
@@ -52,9 +52,6 @@
     <ClCompile Include="externals\imgui\imgui_widgets.cpp">
       <Filter>External\imgui</Filter>
     </ClCompile>
-    <ClCompile Include="Debug\DebugCamera.cpp">
-      <Filter>Debug</Filter>
-    </ClCompile>
     <ClCompile Include="Input\Input.cpp">
       <Filter>Input</Filter>
     </ClCompile>
@@ -68,6 +65,9 @@
       <Filter>Utlity</Filter>
     </ClCompile>
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="Debug\DebugCamera.cpp">
+      <Filter>Debug</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <FxCompile Include="Shaders\Object3d.PS.hlsl">
@@ -102,12 +102,6 @@
     <ClInclude Include="externals\imgui\imstb_truetype.h">
       <Filter>External\imgui</Filter>
     </ClInclude>
-    <ClInclude Include="Debug\DebugCamera.h">
-      <Filter>Debug</Filter>
-    </ClInclude>
-    <ClInclude Include="Debug\Logger.h">
-      <Filter>Debug</Filter>
-    </ClInclude>
     <ClInclude Include="Input\Input.h">
       <Filter>Input</Filter>
     </ClInclude>
@@ -122,6 +116,12 @@
     </ClInclude>
     <ClInclude Include="Utility\Stringutility.h">
       <Filter>Utlity</Filter>
+    </ClInclude>
+    <ClInclude Include="Debug\Logger.h">
+      <Filter>Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="Debug\DebugCamera.h">
+      <Filter>Debug</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
