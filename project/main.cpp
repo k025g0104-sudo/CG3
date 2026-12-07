@@ -725,7 +725,7 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int)
 	SpriteCommon* spriteCommon = nullptr;
 
 	spriteCommon = new SpriteCommon();
-	spriteCommon->Intialize();
+	spriteCommon->Intialize(dxCommon);
 
 	Sprite* sprite = new Sprite();
 	sprite->Intialize();
@@ -1518,9 +1518,11 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int)
 
 
 			dxCommon->PreDraw();
+			spriteCommon->CommonDraw();
 			commandList->SetGraphicsRootSignature(rootSignature);
 			commandList->SetPipelineState(graphicsPipelineState);
 			commandList->IASetPrimitiveTopology(D3D_PRIMITIVE_TOPOLOGY_TRIANGLELIST);
+
 			//
 			//// 1. バッファのセット
 			//if (bunnyMode)
