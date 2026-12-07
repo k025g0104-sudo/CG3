@@ -29,6 +29,9 @@
     <Filter Include="Debug">
       <UniqueIdentifier>{9068ed1e-a415-4ab9-9570-2fc6490aa6ec}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Sprite">
+      <UniqueIdentifier>{00d9cdd7-6295-4759-ae69-22bb104c79ce}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="externals\imgui\imgui.cpp">
@@ -67,6 +70,12 @@
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Debug\DebugCamera.cpp">
       <Filter>Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="Sprite\Sprite.cpp">
+      <Filter>Sprite</Filter>
+    </ClCompile>
+    <ClCompile Include="Sprite\SpriteCommon.cpp">
+      <Filter>Sprite</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -122,6 +131,12 @@
     </ClInclude>
     <ClInclude Include="Debug\DebugCamera.h">
       <Filter>Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="Sprite\Sprite.h">
+      <Filter>Sprite</Filter>
+    </ClInclude>
+    <ClInclude Include="Sprite\SpriteCommon.h">
+      <Filter>Sprite</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

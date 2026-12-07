@@ -149,6 +149,8 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Debug\DebugCamera.cpp" />
+    <ClCompile Include="Sprite\Sprite.cpp" />
+    <ClCompile Include="Sprite\SpriteCommon.cpp" />
     <ClCompile Include="Utility\D3DResourceLeakChecker.cpp" />
     <ClCompile Include="System\DirectXCommon.cpp" />
     <ClCompile Include="externals\imgui\imgui.cpp">
@@ -210,6 +212,8 @@
   <ItemGroup>
     <ClInclude Include="Debug\DebugCamera.h" />
     <ClInclude Include="Debug\Logger.h" />
+    <ClInclude Include="Sprite\Sprite.h" />
+    <ClInclude Include="Sprite\SpriteCommon.h" />
     <ClInclude Include="Utility\D3DResourceLeakChecker.h" />
     <ClInclude Include="System\DirectXCommon.h" />
     <ClInclude Include="externals\imgui\imconfig.h" />

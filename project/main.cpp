@@ -19,6 +19,8 @@
 #include "Utility/D3DResourceLeakChecker.h"
 #include "Debug/Logger.h"
 #include "Utility/StringUtility.h"
+#include "Sprite/Sprite.h"
+#include "Sprite/SpriteCommon.h"
 #ifdef _DEBUG
 #include "externals/imgui/imgui.h"
 #include "externals/imgui/imgui_impl_win32.h"
@@ -719,6 +721,14 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int)
 	// DirectXの初期化(デバイス〜ImGuiまで全部ここ)
 	DirectXCommon* dxCommon = new DirectXCommon();
 	dxCommon->Initialize(winApp);
+
+	SpriteCommon* spriteCommon = nullptr;
+
+	spriteCommon = new SpriteCommon();
+	spriteCommon->Intialize();
+
+	Sprite* sprite = new Sprite();
+	sprite->Intialize();
 
 	// 以降のコードで使うので DirectXCommon から借りてくる
 	HRESULT hr = S_OK;
@@ -1603,6 +1613,12 @@ int WINAPI WinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ LPSTR, _In_ int)
 	//ウィンドウ・COMの終了処理は delete の前に呼ぶ
 	winApp->Finalize();
 	delete winApp;
+
+	delete sprite;
+	sprite = nullptr;
+
+	delete spriteCommon;
+	spriteCommon = nullptr;
 
 	if (mouse)
 	{
